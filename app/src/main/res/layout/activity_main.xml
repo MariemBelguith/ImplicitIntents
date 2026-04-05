@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Titre -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Implicit Intents"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <!-- Image centrée -->
+        @mipmap/ic_launcher
+
+        <!-- Champ URL -->
+        <EditText
+            android:id="@+id/edit_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="http://developer.android.com" />
+
+        <Button
+            android:id="@+id/button_open_website"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN WEBSITE"
+            android:backgroundTint="#6200EE"
+            android:textColor="@android:color/white" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="#6200EE"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Champ Localisation -->
+        <EditText
+            android:id="@+id/edit_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ISIMS" />
+
+        <Button
+            android:id="@+id/button_open_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN LOCATION"
+            android:backgroundTint="#6200EE"
+            android:textColor="@android:color/white" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="#6200EE"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Champ Texte à partager -->
+        <EditText
+            android:id="@+id/edit_share"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mobile Programming Example" />
+
+        <Button
+            android:id="@+id/button_share_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SHARE THIS TEXT"
+            android:backgroundTint="#6200EE"
+            android:textColor="@android:color/white" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="#6200EE"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
